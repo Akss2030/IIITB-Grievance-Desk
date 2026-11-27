@@ -1,0 +1,6 @@
+{
+  "name": "IIIT Bhopal Student Council",
+  "description": "Official IIIT Bhopal Student Council Grievance and Student Support Portal — Academic Project by Akss Sachin Singh (26U020003, FOCP CSE-1003).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
